@@ -81,7 +81,6 @@ Run each cell step-by-step. During execution, you will:
 
 **Note:** Make sure your API keys are configured before running.
 
-## 💻 Relevant Code Examples
 
 ### Loading and Optimizing the Model
 This step reduces memory usage while keeping performance stable.
